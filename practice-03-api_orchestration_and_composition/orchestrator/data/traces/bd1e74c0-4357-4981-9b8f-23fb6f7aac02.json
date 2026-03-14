@@ -1,0 +1,21 @@
+{
+  "orderId": "ord-inv-fail-001",
+  "status": "failed",
+  "code": "failed",
+  "trace": [
+    {
+      "step": "payment_authorize",
+      "status": "success",
+      "startedAt": "2026-03-14T12:39:49.884Z",
+      "finishedAt": "2026-03-14T12:39:49.890Z",
+      "durationMs": 6
+    },
+    {
+      "step": "payment_refund",
+      "status": "success",
+      "startedAt": "2026-03-14T12:39:49.897Z",
+      "finishedAt": "2026-03-14T12:39:49.901Z",
+      "durationMs": 4
+    }
+  ]
+}

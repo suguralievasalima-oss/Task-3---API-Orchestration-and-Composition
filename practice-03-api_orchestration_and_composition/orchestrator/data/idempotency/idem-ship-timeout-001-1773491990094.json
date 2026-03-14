@@ -1,0 +1,41 @@
+{
+  "payloadHash": "20746b03ea536f75131f4ce0cd1c1d907e8c5bf1cbd1ee47107f2de78f26baa4",
+  "response": {
+    "status": 504,
+    "body": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "code": "timeout",
+      "trace": [
+        {
+          "step": "payment_authorize",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:50.100Z",
+          "finishedAt": "2026-03-14T12:39:50.104Z",
+          "durationMs": 4
+        },
+        {
+          "step": "inventory_reserve",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:50.104Z",
+          "finishedAt": "2026-03-14T12:39:50.109Z",
+          "durationMs": 5
+        },
+        {
+          "step": "inventory_release",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.112Z",
+          "finishedAt": "2026-03-14T12:39:55.116Z",
+          "durationMs": 4
+        },
+        {
+          "step": "payment_refund",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.116Z",
+          "finishedAt": "2026-03-14T12:39:55.121Z",
+          "durationMs": 5
+        }
+      ]
+    }
+  }
+}

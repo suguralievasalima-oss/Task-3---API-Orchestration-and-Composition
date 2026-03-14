@@ -1,0 +1,19 @@
+{
+  "payloadHash": "ea9e1d1a825239f599c99ed0df3a83c0e099f8ec3aec4935d42828379943043c",
+  "response": {
+    "status": 422,
+    "body": {
+      "code": "compensation_failed",
+      "trace": [
+        {
+          "service": "payment",
+          "action": "authorize"
+        },
+        {
+          "service": "payment",
+          "action": "refund"
+        }
+      ]
+    }
+  }
+}

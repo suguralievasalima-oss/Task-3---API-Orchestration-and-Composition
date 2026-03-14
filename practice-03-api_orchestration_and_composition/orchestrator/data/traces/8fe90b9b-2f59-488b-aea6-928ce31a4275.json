@@ -1,0 +1,35 @@
+{
+  "orderId": "ord-trace-1773491996016",
+  "status": "failed",
+  "code": "failed",
+  "trace": [
+    {
+      "step": "payment_authorize",
+      "status": "success",
+      "startedAt": "2026-03-14T12:39:56.019Z",
+      "finishedAt": "2026-03-14T12:39:56.023Z",
+      "durationMs": 4
+    },
+    {
+      "step": "inventory_reserve",
+      "status": "success",
+      "startedAt": "2026-03-14T12:39:56.023Z",
+      "finishedAt": "2026-03-14T12:39:56.027Z",
+      "durationMs": 4
+    },
+    {
+      "step": "shipping_create",
+      "status": "success",
+      "startedAt": "2026-03-14T12:39:56.027Z",
+      "finishedAt": "2026-03-14T12:39:56.031Z",
+      "durationMs": 4
+    },
+    {
+      "step": "payment_refund",
+      "status": "success",
+      "startedAt": "2026-03-14T12:39:56.035Z",
+      "finishedAt": "2026-03-14T12:39:56.038Z",
+      "durationMs": 3
+    }
+  ]
+}

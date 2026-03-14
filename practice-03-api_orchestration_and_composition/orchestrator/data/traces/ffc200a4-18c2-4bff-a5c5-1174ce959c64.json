@@ -1,0 +1,14 @@
+{
+  "orderId": "ord-pay-fail-001",
+  "status": "failed",
+  "code": "failed",
+  "trace": [
+    {
+      "step": "payment_refund",
+      "status": "success",
+      "startedAt": "2026-03-14T12:39:49.666Z",
+      "finishedAt": "2026-03-14T12:39:49.673Z",
+      "durationMs": 7
+    }
+  ]
+}

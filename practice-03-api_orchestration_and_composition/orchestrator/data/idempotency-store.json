@@ -1,0 +1,3033 @@
+{
+  "records": {
+    "idem-happy-001": {
+      "requestHash": "sha256:710f376a70918cd880779ff5e2113ee820aa39242069a8ccc9bf89bfe978b674",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-happy-001",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:35.045Z"
+    },
+    "idem-pay-fail-001-1772988995222": {
+      "requestHash": "sha256:ff418e70aeb9f7dbe3942dc5cbb0af3b1282dc6c68dd648d06da2b75fdefc1ab",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-pay-fail-001",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:35.240Z"
+    },
+    "idem-inv-fail-001-1772988995425": {
+      "requestHash": "sha256:cbc521b22a688d49033ba30d96e527f25283b0e9d4c753a1e4d5016d1e5df77e",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-inv-fail-001",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:35.437Z"
+    },
+    "idem-ship-timeout-001-1772988995626": {
+      "requestHash": "sha256:20746b03ea536f75131f4ce0cd1c1d907e8c5bf1cbd1ee47107f2de78f26baa4",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-ship-timeout-001",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:35.646Z"
+    },
+    "idem-comp-fail-1772988995834": {
+      "requestHash": "sha256:cbc521b22a688d49033ba30d96e527f25283b0e9d4c753a1e4d5016d1e5df77e",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-inv-fail-001",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:35.848Z"
+    },
+    "idem-replay-001-1772988996027": {
+      "requestHash": "sha256:ea9e1d1a825239f599c99ed0df3a83c0e099f8ec3aec4935d42828379943043c",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-replay-001",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:36.036Z"
+    },
+    "idem-mismatch-001-1772988996214": {
+      "requestHash": "sha256:662485b667f22ec6862d9e9493be38a5faf432bfbbd60d1b65762367019de8f9",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-mismatch-001",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:36.232Z"
+    },
+    "idem-trace-1772988996418": {
+      "requestHash": "sha256:fc4f97c54d92b732f93e8a4af8c1e87943c2f3bf949b2f0f67f4c350161ef4cc",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-trace-1772988996418",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:36.433Z"
+    },
+    "idem-stress-0-1772988996605": {
+      "requestHash": "sha256:4d690779e87b22fe770a2b7ddc8afb28941bb181f5f7a5d8f0549078131176e5",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-stress-0-1772988996605",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:36.614Z"
+    },
+    "idem-stress-1-1772988996615": {
+      "requestHash": "sha256:01c6757bce51795fe61fcbd61823be49c4cb6456f19fbc2dafcca4c7f71e841c",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-stress-1-1772988996615",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:36.623Z"
+    },
+    "idem-stress-2-1772988996625": {
+      "requestHash": "sha256:9a0337d6a2bc055e0767fb13db1c54c5c5b668e7c68714f284394f5e49d3a7c9",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-stress-2-1772988996625",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:36.634Z"
+    },
+    "idem-stress-3-1772988996636": {
+      "requestHash": "sha256:e3f70bf941f4ebb2af1a1b25d1c89a9cc271b246cda5f80a058d552c25f7d750",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-stress-3-1772988996636",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:36.645Z"
+    },
+    "idem-stress-4-1772988996647": {
+      "requestHash": "sha256:33b9d795c9a884cd12405821c2bd2700e3a003cf831e1ec53195e765c2402fc2",
+      "state": "failed",
+      "httpStatus": 422,
+      "response": {
+        "orderId": "ord-stress-4-1772988996647",
+        "status": "failed",
+        "code": "not_implemented",
+        "message": "Implement orchestration logic in orchestrator/server.js",
+        "trace": []
+      },
+      "updatedAt": "2026-03-08T16:56:36.657Z"
+    }
+  },
+  "idem-happy-001": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-happy-001",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    }
+  },
+  "idem-pay-fail-001-1773412506620": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    }
+  },
+  "idem-inv-fail-001-1773412506842": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    }
+  },
+  "idem-ship-timeout-001-1773412507056": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    }
+  },
+  "idem-comp-fail-1773412507272": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    }
+  },
+  "idem-replay-001-1773412507485": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    }
+  },
+  "idem-mismatch-001-1773412507711": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    }
+  },
+  "idem-trace-1773412507932": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-trace-1773412507932",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    }
+  },
+  "idem-stress-0-1773412508132": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-stress-0-1773412508132",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    }
+  },
+  "idem-stress-1-1773412508157": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-stress-1-1773412508157",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    }
+  },
+  "idem-stress-2-1773412508183": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-stress-2-1773412508182",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    }
+  },
+  "idem-stress-3-1773412508205": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-stress-3-1773412508205",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    }
+  },
+  "idem-stress-4-1773412508228": {
+    "status": "in_progress",
+    "payload": {
+      "orderId": "ord-stress-4-1773412508228",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    }
+  },
+  "idem-pay-fail-001-1773413073050": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773413073302": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773413073522": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773413073754": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773413073962": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773413074181": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773413074413": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773413074413",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773413074413",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773413074620": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773413074620",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773413074620",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773413074651": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773413074651",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773413074651",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773413074685": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773413074685",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773413074685",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773413074722": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773413074722",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773413074722",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773413074757": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773413074757",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773413074757",
+      "status": "failed",
+      "code": "compensation_failed",
+      "trace": []
+    }
+  },
+  "idem-pay-fail-001-1773413257428": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773413257668": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773413257887": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773413258109": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773413258321": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773413258541": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773413258757": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773413258757",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773413258757",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773413258976": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773413258976",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773413258976",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773413259001": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773413259001",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773413259001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773413259032": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773413259032",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773413259032",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773413259063": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773413259063",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773413259063",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773413259097": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773413259097",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773413259097",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-pay-fail-001-1773413662935": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773413663172": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773413663393": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773413663604": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773413663811": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773413664049": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773413664286": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773413664286",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773413664286",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773413664491": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773413664491",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773413664491",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773413664517": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773413664517",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773413664517",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773413664548": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773413664548",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773413664548",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773413664581": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773413664581",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773413664581",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773413664614": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773413664614",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773413664614",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-pay-fail-001-1773414299406": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773414299646": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773414299864": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773414300085": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773414300297": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773414300518": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773414300766": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773414300766",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773414300766",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773414300987": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773414300987",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773414300987",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773414301024": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773414301024",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773414301024",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773414301066": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773414301065",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773414301065",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773414301104": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773414301104",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773414301104",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773414301139": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773414301139",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773414301139",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-pay-fail-001-1773423428956": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773423429214": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773423429430": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773423429650": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773423429861": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773423430097": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773423430318": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773423430318",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773423430318",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773423430524": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773423430524",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773423430524",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773423430554": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773423430554",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773423430554",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773423430587": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773423430587",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773423430587",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773423430617": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773423430617",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773423430617",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773423430652": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773423430652",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773423430652",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-pay-fail-001-1773424352787": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773424353032": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773424353250": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773424353471": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773424353682": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773424353906": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773424354138": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773424354138",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773424354138",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773424354355": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773424354355",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773424354355",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773424354384": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773424354384",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773424354384",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773424354415": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773424354415",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773424354415",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773424354448": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773424354448",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773424354448",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773424354480": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773424354480",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773424354480",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-pay-fail-001-1773424585857": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773424586112": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773424586329": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773424586550": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773424586761": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773424586996": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773424587216": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773424587216",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773424587216",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773424587422": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773424587422",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773424587422",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773424587454": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773424587454",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773424587454",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773424587489": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773424587489",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773424587489",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773424587524": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773424587524",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773424587524",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773424587562": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773424587562",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773424587562",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-pay-fail-001-1773424925477": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773424925722": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773424925944": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773424926157": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773424926371": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773424926591": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773424926825": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773424926825",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773424926825",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773424927029": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773424927029",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773424927029",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773424927060": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773424927060",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773424927060",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773424927096": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773424927096",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773424927096",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773424927132": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773424927132",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773424927132",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773424927170": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773424927170",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773424927170",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-pay-fail-001-1773425334598": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773425334850": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773425335070": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773425335290": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773425335504": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773425335728": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773425335954": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773425335954",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773425335954",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773425336176": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773425336176",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773425336176",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773425336206": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773425336206",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773425336206",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773425336241": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773425336241",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773425336241",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773425336274": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773425336274",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773425336274",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773425336307": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773425336307",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773425336307",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-pay-fail-001-1773425769119": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-pay-fail-001",
+      "customerId": "cust-2",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-200",
+          "quantity": 2,
+          "price": 5
+        }
+      ],
+      "amount": 10
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-inv-fail-001-1773425769372": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-ship-timeout-001-1773425769588": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-ship-timeout-001",
+      "customerId": "cust-4",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-400",
+          "quantity": 1,
+          "price": 99
+        }
+      ],
+      "amount": 99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-ship-timeout-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-comp-fail-1773425769810": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-inv-fail-001",
+      "customerId": "cust-3",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-300",
+          "quantity": 3,
+          "price": 7
+        }
+      ],
+      "amount": 21
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-replay-001-1773425770023": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-replay-001",
+      "customerId": "cust-5",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-500",
+          "quantity": 1,
+          "price": 12.5
+        }
+      ],
+      "amount": 12.5
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-mismatch-001-1773425770257": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-mismatch-001",
+      "customerId": "cust-6",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-600",
+          "quantity": 1,
+          "price": 20
+        }
+      ],
+      "amount": 20
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-trace-1773425770477": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-trace-1773425770477",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-trace-1773425770477",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-0-1773425770696": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-0-1773425770696",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-0-1773425770696",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-1-1773425770727": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-1-1773425770727",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-1-1773425770727",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-2-1773425770764": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-2-1773425770764",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-2-1773425770764",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-3-1773425770801": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-3-1773425770801",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-3-1773425770801",
+      "status": "failed",
+      "trace": []
+    }
+  },
+  "idem-stress-4-1773425770838": {
+    "status": "failed",
+    "payload": {
+      "orderId": "ord-stress-4-1773425770838",
+      "customerId": "cust-1",
+      "recipient": "student@example.test",
+      "items": [
+        {
+          "sku": "p-100",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "amount": 9.99
+    },
+    "httpStatus": 422,
+    "response": {
+      "orderId": "ord-stress-4-1773425770838",
+      "status": "failed",
+      "trace": []
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "orderId": "ord-inv-fail-001",
+  "status": "failed",
+  "code": "compensation_failed",
+  "trace": [
+    {
+      "step": "payment_authorize",
+      "status": "success",
+      "startedAt": "2026-03-14T12:39:55.340Z",
+      "finishedAt": "2026-03-14T12:39:55.346Z",
+      "durationMs": 6
+    }
+  ]
+}

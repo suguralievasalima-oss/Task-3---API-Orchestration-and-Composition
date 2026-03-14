@@ -1,0 +1,20 @@
+{
+  "payloadHash": "ff418e70aeb9f7dbe3942dc5cbb0af3b1282dc6c68dd648d06da2b75fdefc1ab",
+  "response": {
+    "status": 422,
+    "body": {
+      "orderId": "ord-pay-fail-001",
+      "status": "failed",
+      "code": "failed",
+      "trace": [
+        {
+          "step": "payment_refund",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:49.666Z",
+          "finishedAt": "2026-03-14T12:39:49.673Z",
+          "durationMs": 7
+        }
+      ]
+    }
+  }
+}

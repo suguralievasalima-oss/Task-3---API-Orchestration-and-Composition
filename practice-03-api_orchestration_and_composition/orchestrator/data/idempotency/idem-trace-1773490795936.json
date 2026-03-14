@@ -1,0 +1,10 @@
+{
+  "payloadHash": "b3bd783dd368f2a107693545105d4694751bba088c1fd83ae2b326d47852c245",
+  "response": {
+    "status": 422,
+    "body": {
+      "code": "compensation_failed",
+      "trace": []
+    }
+  }
+}

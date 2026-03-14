@@ -1,0 +1,27 @@
+{
+  "payloadHash": "cbc521b22a688d49033ba30d96e527f25283b0e9d4c753a1e4d5016d1e5df77e",
+  "response": {
+    "status": 422,
+    "body": {
+      "orderId": "ord-inv-fail-001",
+      "status": "failed",
+      "code": "failed",
+      "trace": [
+        {
+          "step": "payment_authorize",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:49.884Z",
+          "finishedAt": "2026-03-14T12:39:49.890Z",
+          "durationMs": 6
+        },
+        {
+          "step": "payment_refund",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:49.897Z",
+          "finishedAt": "2026-03-14T12:39:49.901Z",
+          "durationMs": 4
+        }
+      ]
+    }
+  }
+}

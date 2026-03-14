@@ -1,0 +1,41 @@
+{
+  "payloadHash": "92791a7411e0ba5375821e6ed6c8b75634adfdc67b0fa046241f4582d9aa25f1",
+  "response": {
+    "status": 422,
+    "body": {
+      "orderId": "ord-stress-4-1773491996375",
+      "status": "failed",
+      "code": "failed",
+      "trace": [
+        {
+          "step": "payment_authorize",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:56.378Z",
+          "finishedAt": "2026-03-14T12:39:56.381Z",
+          "durationMs": 3
+        },
+        {
+          "step": "inventory_reserve",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:56.381Z",
+          "finishedAt": "2026-03-14T12:39:56.385Z",
+          "durationMs": 4
+        },
+        {
+          "step": "shipping_create",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:56.385Z",
+          "finishedAt": "2026-03-14T12:39:56.389Z",
+          "durationMs": 4
+        },
+        {
+          "step": "payment_refund",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:56.392Z",
+          "finishedAt": "2026-03-14T12:39:56.395Z",
+          "durationMs": 3
+        }
+      ]
+    }
+  }
+}

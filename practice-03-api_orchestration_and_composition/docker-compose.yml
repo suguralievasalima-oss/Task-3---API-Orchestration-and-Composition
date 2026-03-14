@@ -1,0 +1,36 @@
+version: "3.9"
+
+services:
+
+  orchestrator:
+    build: ./orchestrator
+    ports:
+      - "3000:3000"
+    environment:
+      ORCHESTRATOR_PORT: 3000
+      PAYMENT_URL: http://payment:4001
+      INVENTORY_URL: http://inventory:4002
+      SHIPPING_URL: http://shipping:4003
+      NOTIFICATION_URL: http://notification:4004
+    volumes:
+      - ./orchestrator/data:/data
+
+  payment:
+    build: ./mock-services/payment
+    ports:
+      - "4001:4001"
+
+  inventory:
+    build: ./mock-services/inventory
+    ports:
+      - "4002:4002"
+
+  shipping:
+    build: ./mock-services/shipping
+    ports:
+      - "4003:4003"
+
+  notification:
+    build: ./mock-services/notification
+    ports:
+      - "4004:4004"

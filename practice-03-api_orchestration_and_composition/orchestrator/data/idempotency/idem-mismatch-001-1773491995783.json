@@ -1,0 +1,41 @@
+{
+  "payloadHash": "662485b667f22ec6862d9e9493be38a5faf432bfbbd60d1b65762367019de8f9",
+  "response": {
+    "status": 422,
+    "body": {
+      "orderId": "ord-mismatch-001",
+      "status": "failed",
+      "code": "failed",
+      "trace": [
+        {
+          "step": "payment_authorize",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.787Z",
+          "finishedAt": "2026-03-14T12:39:55.792Z",
+          "durationMs": 5
+        },
+        {
+          "step": "inventory_reserve",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.792Z",
+          "finishedAt": "2026-03-14T12:39:55.796Z",
+          "durationMs": 4
+        },
+        {
+          "step": "shipping_create",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.796Z",
+          "finishedAt": "2026-03-14T12:39:55.800Z",
+          "durationMs": 4
+        },
+        {
+          "step": "payment_refund",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.804Z",
+          "finishedAt": "2026-03-14T12:39:55.808Z",
+          "durationMs": 4
+        }
+      ]
+    }
+  }
+}

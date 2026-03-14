@@ -1,0 +1,41 @@
+{
+  "payloadHash": "ea9e1d1a825239f599c99ed0df3a83c0e099f8ec3aec4935d42828379943043c",
+  "response": {
+    "status": 422,
+    "body": {
+      "orderId": "ord-replay-001",
+      "status": "failed",
+      "code": "failed",
+      "trace": [
+        {
+          "step": "payment_authorize",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.553Z",
+          "finishedAt": "2026-03-14T12:39:55.557Z",
+          "durationMs": 4
+        },
+        {
+          "step": "inventory_reserve",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.557Z",
+          "finishedAt": "2026-03-14T12:39:55.561Z",
+          "durationMs": 4
+        },
+        {
+          "step": "shipping_create",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.561Z",
+          "finishedAt": "2026-03-14T12:39:55.566Z",
+          "durationMs": 5
+        },
+        {
+          "step": "payment_refund",
+          "status": "success",
+          "startedAt": "2026-03-14T12:39:55.571Z",
+          "finishedAt": "2026-03-14T12:39:55.577Z",
+          "durationMs": 6
+        }
+      ]
+    }
+  }
+}

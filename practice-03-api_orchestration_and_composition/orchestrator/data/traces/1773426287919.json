@@ -1,0 +1,12 @@
+{
+  "trace": [
+    {
+      "service": "payment",
+      "action": "authorize"
+    },
+    {
+      "service": "payment",
+      "action": "refund"
+    }
+  ]
+}
